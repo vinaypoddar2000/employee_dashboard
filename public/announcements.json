@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "New HR Portal",
+    "description": "The HR portal will be migrated next weekend. Employees should complete leave requests before Friday.",
+    "date": "2026-07-10",
+    "category": "HR"
+  },
+  {
+    "id": 2,
+    "title": "Independence Day Celebration",
+    "description": "Join us for the annual Independence Day celebration with games, cultural events and lunch.",
+    "date": "2026-08-15",
+    "category": "Event"
+  },
+  {
+    "id": 3,
+    "title": "Security Update",
+    "description": "Mandatory password reset for all employees before July 15 to improve account security.",
+    "date": "2026-07-15",
+    "category": "IT"
+  }
+]

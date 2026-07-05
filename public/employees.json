@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "email": "john.smith@company.com",
+    "department": "Engineering",
+    "designation": "Frontend Developer",
+    "phone": "+1 9876543210",
+    "avatar": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "name": "Emma Johnson",
+    "email": "emma.johnson@company.com",
+    "department": "HR",
+    "designation": "HR Manager",
+    "phone": "+1 9876543211",
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 3,
+    "name": "David Miller",
+    "email": "david.miller@company.com",
+    "department": "Finance",
+    "designation": "Accountant",
+    "phone": "+1 9876543212",
+    "avatar": "https://i.pravatar.cc/150?img=8"
+  },
+  {
+    "id": 4,
+    "name": "Sophia Brown",
+    "email": "sophia.brown@company.com",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "phone": "+1 9876543213",
+    "avatar": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 5,
+    "name": "Michael Lee",
+    "email": "michael.lee@company.com",
+    "department": "Marketing",
+    "designation": "Marketing Lead",
+    "phone": "+1 9876543214",
+    "avatar": "https://i.pravatar.cc/150?img=15"
+  }
+]
