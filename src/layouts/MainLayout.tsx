@@ -2,35 +2,54 @@ import type { ReactNode } from "react";
 
 import Sidebar from "../components/Sidebar";
 import Navbar from "../components/Navbar";
+import MobileSidebar from "../components/layout/MobileSidebar";
 
 interface Props {
-    children: ReactNode;
+  children: ReactNode;
 }
 
 export default function MainLayout({
-    children
+  children,
 }: Props) {
+  return (
+    <div className="min-h-screen bg-gray-100 transition-colors dark:bg-gray-900">
 
-    return (
+      <div className="flex">
 
-        <div className="flex min-h-screen bg-gray-100">
+        {/* Desktop Sidebar */}
 
-            <Sidebar />
+        <div className="hidden lg:block">
+          <Sidebar />
+        </div>
 
-            <div className="flex flex-1 flex-col">
+        {/* Main */}
 
-                <Navbar />
+        <div className="flex flex-1 flex-col">
 
-                <main className="flex-1 p-8">
+          {/* Mobile Header */}
 
-                    {children}
+          <div className="flex items-center justify-between border-b bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 lg:hidden">
 
-                </main>
+            <MobileSidebar />
 
-            </div>
+            <h2 className="font-semibold dark:text-white">
+              Employee Dashboard
+            </h2>
+
+          </div>
+
+          <Navbar />
+
+          <main className="flex-1 p-6">
+
+            {children}
+
+          </main>
 
         </div>
 
-    );
+      </div>
 
+    </div>
+  );
 }

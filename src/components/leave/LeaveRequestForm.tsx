@@ -33,7 +33,7 @@ export default function LeaveRequestForm() {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="space-y-5 rounded-xl bg-white p-6 shadow"
+      className="space-y-5 rounded-xl bg-white dark:bg-gray-800 p-6 shadow"
     >
       <h2 className="text-2xl font-bold">
         Leave Request

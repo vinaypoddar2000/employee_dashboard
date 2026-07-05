@@ -1,75 +1,253 @@
-# React + TypeScript + Vite
+# Employee Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Employee Dashboard built with React, TypeScript, Tailwind CSS v4, and Zustand. The application provides a centralized dashboard for managing employee-related information, including attendance, leave management, team directory, company announcements, and profile details. It features an intuitive and responsive interface that works seamlessly across desktop, tablet, and mobile devices.
 
-Currently, two official plugins are available:
+To enhance the user experience, the project includes interactive charts, smooth animations, loading states, dark mode support, and an AI-powered announcement summarizer. Mock APIs and local JSON data are used to simulate backend services, making the application easy to run and test without requiring a server.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Dashboard
+- Employee Statistics
+- Weekly Attendance Chart
+- Recent Employees
+- Upcoming Holidays
+- Responsive Dashboard Cards
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Leave Management
+- Leave Summary
+- Leave Request Form
+- Form Validation
+- Leave History
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Team Directory
+- Employee List
+- Search Employees
+- Department Filter
+- Responsive Cards
 
-```
+### Company Announcements
+- Announcement List
+- AI Announcement Summarizer
+- Expand/Collapse Announcements
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Additional Features
+- Dark Mode 🌙
+- Responsive Layout
+- Mobile Sidebar
+- Loading Skeleton
+- Notification Bell
+- Profile Page
+- Smooth Animations using Framer Motion
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
+
+| Technology | Description |
+|------------|-------------|
+| React 19 | Frontend Library |
+| TypeScript | Vite |
+| Tailwind CSS v4 | Styling |
+| Zustand | State Management |
+| React Router DOM | Routing |
+| React Hook Form | Forms |
+| Form Validation | Charts |
+| Framer Motion | Animations |
+| React Icons | Icons |
+| React Hot Toast | Notifications |
+
+---
+
+## 📂 Project Structure
 
 ```
+src/
+│
+├── assets/
+├── components/
+│   ├── ai/
+│   ├── announcements/
+│   ├── common/
+│   ├── dashboard/
+│   ├── layout/
+│   ├── leave/
+│   └── team/
+│
+├── layouts/
+├── pages/
+├── services/
+├── store/
+├── types/
+├── utils/
+├── App.tsx
+├── index.css
+└── main.tsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/vinaypoddar2000/employee_dashboard.git
+```
+
+Navigate to the project
+
+```bash
+cd employee-dashboard
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Open
+
+```
+http://localhost:5173
+```
+
+---
+
+## 📊 Mock Data
+
+The application uses local JSON files to simulate API responses.
+
+- Announcements
+- Attendance
+- Employees
+- Leave Summary
+
+The mock API layer is located in:
+
+```
+src/services/api.ts
+```
+
+---
+
+## 🤖 AI Feature
+
+### AI Announcement Summarizer
+
+The dashboard includes an AI-powered announcement summarizer that generates concise summaries of company announcements.
+
+Current implementation:
+
+- Mock AI summary generation
+
+Can be easily extended to use:
+
+- OpenAI API
+- Gemini API
+- Claude API
+
+---
+
+## 🌙 Dark Mode
+
+Dark Mode is implemented using:
+
+- next-themes
+- Tailwind CSS v4
+
+Users can switch between Light and Dark themes using the Theme Toggle in the navigation bar.
+
+---
+
+## 📱 Responsive Design
+
+The application is fully responsive.
+
+Supported devices:
+
+- Desktop
+- Tablet
+- Mobile
+
+Responsive features include:
+
+- Mobile Sidebar
+- Responsive Dashboard Cards
+- Adaptive Layouts
+- Responsive Tables and Forms
+
+---
+
+## 🎨 UI Highlights
+
+- Modern HR Dashboard
+- Reusable Components
+- Smooth Animations
+- Clean Typography
+- Professional Color Palette
+- Interactive Cards
+
+---
+
+## 🏗️ Architecture
+
+```
+Pages
+      │
+      ▼
+Layouts
+      │
+      ▼
+Components
+      │
+      ▼
+Zustand Store
+      │
+      ▼
+Mock API
+      │
+      ▼
+Local JSON Data
+```
+
+---
+
+## ⚖️ Trade-offs
+
+- Used local JSON instead of a backend.
+- AI summarization is mocked for demonstration.
+- No authentication or authorization.
+- No database persistence.
+
+---
+
+## 🔮 Future Improvements
+
+- Authentication
+- Real Backend APIs
+- Email Notifications
+- Leave Approval Workflow
+- Role-based Access Control
+- AI Chat Assistant
+- Voice Search
+
+---
+
+## 👨‍💻 Author
+
+Vinay Poddar

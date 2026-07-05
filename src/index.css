@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 html,
 body,
 #root {
@@ -11,6 +13,11 @@ body {
   margin: 0;
   font-family: Inter, sans-serif;
   background: #f5f7fb;
+  transition: background-color 0.3s ease;
+}
+
+.dark body {
+  background: #111827;
 }
 
 * {

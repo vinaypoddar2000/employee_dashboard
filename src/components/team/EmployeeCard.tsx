@@ -16,7 +16,7 @@ export default function EmployeeCard({
         scale: 1.03,
       }}
       onClick={onClick}
-      className="cursor-pointer rounded-xl bg-white p-5 shadow-md transition"
+      className="cursor-pointer rounded-xl bg-white dark:bg-gray-800 p-5 shadow-md transition"
     >
       <img
         src={employee.avatar}

@@ -27,7 +27,7 @@ export default function AnnouncementCard({
   return (
     <motion.div
       whileHover={{ scale: 1.02 }}
-      className="rounded-xl bg-white p-6 shadow-md"
+      className="rounded-xl bg-white dark:bg-gray-800 p-6 shadow-md"
     >
       <div className="mb-4 flex items-center justify-between">
         <CategoryBadge

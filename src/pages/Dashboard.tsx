@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import {
   FiUsers,
   FiCalendar,
@@ -20,18 +19,12 @@ export default function Dashboard() {
     announcements,
     attendance,
     leaves,
-    loadDashboard,
   } = useDashboardStore();
-
-  useEffect(() => {
-    if (employees.length === 0) {
-      loadDashboard();
-    }
-  }, [employees.length, loadDashboard]);
 
   return (
     <MainLayout>
       <div className="space-y-8">
+        {/* Statistics Cards */}
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           <StatCard
             title="Employees"
@@ -62,6 +55,7 @@ export default function Dashboard() {
           />
         </div>
 
+        {/* Charts & Holidays */}
         <div className="grid gap-6 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <AttendanceChart />
@@ -70,6 +64,7 @@ export default function Dashboard() {
           <HolidayCard />
         </div>
 
+        {/* Team Members */}
         <RecentEmployees />
       </div>
     </MainLayout>

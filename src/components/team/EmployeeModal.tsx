@@ -13,7 +13,7 @@ export default function EmployeeModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
-      <div className="w-[400px] rounded-xl bg-white p-6">
+      <div className="w-[400px] rounded-xl bg-white dark:bg-gray-800 p-6">
         <img
           src={employee.avatar}
           alt={employee.name}

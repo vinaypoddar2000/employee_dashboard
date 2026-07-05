@@ -14,10 +14,16 @@ export default function AttendanceChart() {
   const { attendance } = useDashboardStore();
 
   return (
-    <div className="rounded-xl bg-white p-6 shadow-md">
-      <h2 className="mb-6 text-xl font-semibold">
-        Weekly Attendance
-      </h2>
+    <div className="rounded-xl bg-white p-6 shadow-md dark:bg-gray-800">
+      <div className="mb-5">
+        <h2 className="text-xl font-semibold dark:text-white">
+          Weekly Attendance
+        </h2>
+
+        <p className="text-sm text-gray-500 dark:text-gray-400">
+          Employee attendance this week
+        </p>
+      </div>
 
       <ResponsiveContainer width="100%" height={320}>
         <LineChart data={attendance}>

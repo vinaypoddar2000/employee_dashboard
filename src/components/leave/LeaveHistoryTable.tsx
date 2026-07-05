@@ -21,7 +21,7 @@ const history = [
 
 export default function LeaveHistoryTable() {
   return (
-    <div className="rounded-xl bg-white p-6 shadow">
+    <div className="rounded-xl bg-white dark:bg-gray-800 p-6 shadow">
       <h2 className="mb-5 text-xl font-bold">
         Leave History
       </h2>

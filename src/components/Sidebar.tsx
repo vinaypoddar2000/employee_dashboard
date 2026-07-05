@@ -39,7 +39,7 @@ const menus = [
 
 export default function Sidebar() {
     return (
-        <aside className="hidden h-screen w-64 border-r bg-white lg:flex lg:flex-col">
+        <aside className="hidden h-screen w-64 border-r bg-white dark:bg-gray-800 lg:flex lg:flex-col">
 
             <div className="border-b p-6">
                 <Logo />
