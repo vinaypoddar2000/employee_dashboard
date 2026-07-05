@@ -17,7 +17,7 @@ export default function Announcements() {
 
   const [search, setSearch] = useState("");
 
-  const [loadingId, setLoadingId] = useState<number | null>(null);
+  // const [loadingId, setLoadingId] = useState<number | null>(null);
 
   const [summary, setSummary] =
     useState("");
@@ -38,7 +38,7 @@ export default function Announcements() {
   async function handleSummarize(
     announcement: Announcement
   ) {
-    setLoadingId(announcement.id);
+    // setLoadingId(announcement.id);
 
     const result =
       await summarizeAnnouncement(
@@ -51,7 +51,7 @@ export default function Announcements() {
 
     setOpen(true);
 
-    setLoadingId(null);
+    // setLoadingId(null);
   }
 
   return (
